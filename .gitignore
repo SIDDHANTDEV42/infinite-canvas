@@ -89,3 +89,6 @@ logs
 Thumbs.db
 .vscode
 .idea
+
+BUILD_LOOPS.md
+V1_SCOPE.md
