@@ -1,0 +1,91 @@
+# dependencies
+node_modules
+*/node_modules
+
+# build outputs
+.next
+*/.next
+dist
+*/dist
+build
+*/build
+out
+*/out
+release
+*/release
+
+# desktop outputs
+src-tauri/target
+target
+.tauri
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.snap
+*.deb
+*.rpm
+dist-electron
+out-electron
+
+# environment files
+.env
+.env.local
+.env.test
+.env.production
+.env.development
+.env.*.local
+
+# keep examples
+!.env.example
+!*.env.example
+
+# local app data / private notes
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+data
+/data
+*/data
+userData
+/userData
+*/userData
+uploads
+/uploads
+*/uploads
+exports
+/exports
+*/exports
+backups
+/backups
+*/backups
+drawings
+/drawings
+*/drawings
+notes
+/notes
+*/notes
+canvases
+/canvases
+*/canvases
+
+# personal exports
+*.canvas.json
+*.notes.json
+*.backup.json
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+logs
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode
+.idea
